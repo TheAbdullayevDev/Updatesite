@@ -1,10 +1,10 @@
 {
-  "version": "1.0.28",
-  "generatedAt": "2026-11-30T09:18:00.971Z",
-  "notes": "Dasturchi rejimi: 57-shablon, 14-savol — video o‘zgardi; 57-shablon, 14-savol — variantlar, to‘g‘ri javob o‘zgardi; 57-shablon, 14-savol — variantlar o‘zgardi",
+  "version": "1.0.29",
+  "generatedAt": "2026-11-30T10:23:49.696Z",
+  "notes": "Dasturchi rejimi: 66-shablon, 17-savol — rasm o‘zgardi (kirill ham)",
   "payload": {
     "path": "content-update.json",
-    "sha256": "299b5aa080fefaa95a70c66f399d777c8f15d871ee18f6fef1524962f330b316"
+    "sha256": "b3f7a0c748bc27497e6ed44a4f3c516a1a86d2da48507c684f62298581357ff9"
   },
   "assets": [
     {
@@ -43,8 +43,8 @@
       "type": "video/mp4"
     },
     {
-      "path": "updates/media/66_17.jpg",
-      "sha256": "6fbb32a05e1261d077c64680879919c970fadbf259b338816d5265915f49336e",
+      "path": "updates/media/66-17.jpg",
+      "sha256": "6fbf5ba2683d432d7aa19479437d41ef2e44540d14dbc3ce3366933d5ee49e16",
       "type": "image/jpeg"
     },
     {
