@@ -1,10 +1,10 @@
 {
-  "version": "1.0.26",
-  "generatedAt": "2026-11-30T09:02:56.226Z",
-  "notes": "Dasturchi rejimi: 60-shablon, 6-savol — izoh o‘zgardi (kirill ham)",
+  "version": "1.0.27",
+  "generatedAt": "2026-11-30T09:13:42.918Z",
+  "notes": "Dasturchi rejimi: 60-shablon, 6-savol — video o‘zgardi; 60-shablon, 6-savol — javob varianti o‘zgardi; 60-shablon, 6-savol — variantlar o‘zgardi; 60-shablon, 6-savol — variantlar, to‘g‘ri javob o‘zgardi",
   "payload": {
     "path": "content-update.json",
-    "sha256": "592f2dfa21f2db1051aed9b6626c86c6f9b777c43ed948ae226ec33fdbc8b4da"
+    "sha256": "beb1f057143a014cf75fc74e733cb0591da2f1b3de6d04eddd0d2f370bc6e441"
   },
   "assets": [
     {
