@@ -1,10 +1,10 @@
 {
-  "version": "1.0.29",
-  "generatedAt": "2026-11-30T10:23:49.696Z",
-  "notes": "Dasturchi rejimi: 66-shablon, 17-savol — rasm o‘zgardi (kirill ham)",
+  "version": "1.0.30",
+  "generatedAt": "2026-11-30T10:35:30.035Z",
+  "notes": "Dasturchi rejimi: 65-shablon, 3-savol — matn o‘zgardi (kirill ham)",
   "payload": {
     "path": "content-update.json",
-    "sha256": "b3f7a0c748bc27497e6ed44a4f3c516a1a86d2da48507c684f62298581357ff9"
+    "sha256": "ec122d72e9982bbc61a1aab7cd5eb1886b2e546edd45d8d9642ba54c22677bff"
   },
   "assets": [
     {
