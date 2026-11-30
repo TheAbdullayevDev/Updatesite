@@ -1,10 +1,10 @@
 {
-  "version": "1.0.32",
-  "generatedAt": "2026-11-30T14:13:03.368Z",
-  "notes": "Dasturchi rejimi: 65-shablon, 4-savol — matn o‘zgardi (kirill ham); 65-shablon, 11-savol — rasm o‘zgardi (kirill ham)",
+  "version": "1.0.33",
+  "generatedAt": "2026-11-30T14:35:51.104Z",
+  "notes": "Dasturchi rejimi: 65-shablon, 11-savol — rasm o‘zgardi (kirill ham); 65-shablon, 11-savol — matn o‘zgardi (kirill ham); 65-shablon, 11-savol — variantlar o‘zgardi (kirill ham); 65-shablon, 11-savol — to‘g‘ri javob o‘zgardi (kirill ham)",
   "payload": {
     "path": "content-update.json",
-    "sha256": "3b0bd42718ab5fad8f9f66a5a87f68b8f3cea21de617521236cfedb021c6edfc"
+    "sha256": "0c747cc69c029d1d74329bac4493c769dab56e08f101871e78d89f0f7fdcde9f"
   },
   "assets": [
     {
@@ -15,6 +15,11 @@
     {
       "path": "updates/media/63-20.jpg",
       "sha256": "c4a18178327456ad2805a0a3479e3be450cd8fceaa19e300919753b1b4f2284f",
+      "type": "image/jpeg"
+    },
+    {
+      "path": "updates/media/65-11.jpg",
+      "sha256": "f65482add45576be4470f8f465ea81513ed5263d71acff3cfd5036672ded2619",
       "type": "image/jpeg"
     },
     {
