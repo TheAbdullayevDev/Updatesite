@@ -1,10 +1,10 @@
 {
-  "version": "1.0.34",
-  "generatedAt": "2026-12-02T11:41:40.111Z",
-  "notes": "Dasturchi rejimi: 57-shablon, 14-savol — rasm o‘zgardi (kirill ham); 57-shablon, 14-savol — matn o‘zgardi (kirill ham); 57-shablon, 14-savol — variantlar o‘zgardi (kirill ham); 57-shablon, 14-savol — variantlar, to‘g‘ri javob o‘zgardi (kirill ham)",
+  "version": "1.0.35",
+  "generatedAt": "2026-12-02T12:40:25.807Z",
+  "notes": "Dasturchi rejimi: 60-shablon, 6-savol — rasm o‘zgardi (kirill ham); 60-shablon, 6-savol — variantlar o‘zgardi (kirill ham)",
   "payload": {
     "path": "content-update.json",
-    "sha256": "30a91a32eca22a04c7c59fbd1bc1c0b9ba5f429623d26d55cc0f86c28eac6261"
+    "sha256": "3299a4778849e043e8f7d639ee0d941c4679869654f081e53ba91e34c5589491"
   },
   "assets": [
     {
