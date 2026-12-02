@@ -1,16 +1,16 @@
 {
-  "version": "1.0.33",
-  "generatedAt": "2026-11-30T14:35:51.104Z",
-  "notes": "Dasturchi rejimi: 65-shablon, 11-savol — rasm o‘zgardi (kirill ham); 65-shablon, 11-savol — matn o‘zgardi (kirill ham); 65-shablon, 11-savol — variantlar o‘zgardi (kirill ham); 65-shablon, 11-savol — to‘g‘ri javob o‘zgardi (kirill ham)",
+  "version": "1.0.34",
+  "generatedAt": "2026-12-02T11:41:40.111Z",
+  "notes": "Dasturchi rejimi: 57-shablon, 14-savol — rasm o‘zgardi (kirill ham); 57-shablon, 14-savol — matn o‘zgardi (kirill ham); 57-shablon, 14-savol — variantlar o‘zgardi (kirill ham); 57-shablon, 14-savol — variantlar, to‘g‘ri javob o‘zgardi (kirill ham)",
   "payload": {
     "path": "content-update.json",
-    "sha256": "0c747cc69c029d1d74329bac4493c769dab56e08f101871e78d89f0f7fdcde9f"
+    "sha256": "30a91a32eca22a04c7c59fbd1bc1c0b9ba5f429623d26d55cc0f86c28eac6261"
   },
   "assets": [
     {
       "path": "updates/media/66-14.MOV",
       "sha256": "96135f5e5d31bda341b7ce09b28b122bcd95fc354b45c199a3f397c2d0295c08",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/63-20.jpg",
@@ -25,12 +25,12 @@
     {
       "path": "updates/media/66-12.MOV",
       "sha256": "56bdb0e3d11301e272c2888026a2e6667415753edb310158da289b6e67a92aca",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/66-13.MOV",
       "sha256": "fd55094956e3fe33b1dabcfe89c1e396dbfe410fa91e27a378e53dafa29ca035",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/66_15.jpg",
@@ -40,12 +40,12 @@
     {
       "path": "updates/media/66-15.MOV",
       "sha256": "03d4ed739ecffb7a4051544ca4f3d5f11000bff2a4726bdbcebbc647ea356d2c",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/66-16.MOV",
       "sha256": "40d81c7896de03c384eb375415856b9122992f4c3db865a2d762c3a7bd9fe655",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/66-17.jpg",
@@ -55,7 +55,7 @@
     {
       "path": "updates/media/66-17.MOV",
       "sha256": "bd05723a48e49f9871082b13272ff83c1763edb9c57e1d81df874a71f6cff714",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/66_18.jpg",
@@ -65,7 +65,7 @@
     {
       "path": "updates/media/66-18.MOV",
       "sha256": "e082bc22cb8e740731942ea1fdc7fcd7ec343466379e4ca09a12db6bb2cd6e13",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/66_19.jpg",
@@ -75,22 +75,22 @@
     {
       "path": "updates/media/66-19.MOV",
       "sha256": "2d4573941589c506c4e48d26061b42042ec7b9bbc1ad615b963766bc1e24907d",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/66-20.MOV",
       "sha256": "838c3f31963b0ab6b1f1fba7ae3baf016508b17c74bff5f4cb6d5d67138dada4",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/67-1.MOV",
       "sha256": "9f53b6735d16c6b0a1f2180a645643d32c725caed7dd0b8304b7d7b22229a83a",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     },
     {
       "path": "updates/media/7875-271.mp4",
       "sha256": "1e67e3692d533dd55a979ab058a9a40a509f090e1c32fa528c3b5162e5afcd2f",
-      "type": "application/octet-stream"
+      "type": "video/mp4"
     }
   ]
 }
