@@ -1,17 +1,12 @@
 {
-  "version": "1.0.36",
-  "generatedAt": "2026-12-02T13:19:51.315Z",
-  "notes": "Dasturchi rejimi: 52-shablon, 5-savol — variantlar o‘zgardi (kirill ham)",
+  "version": "1.0.37",
+  "generatedAt": "2026-12-02T13:36:12.323Z",
+  "notes": "Dasturchi rejimi: 63-shablon, 16-savol — rasm o‘zgardi (kirill ham); 63-shablon, 16-savol — video o‘zgardi (kirill ham); 63-shablon, 16-savol — variantlar o‘zgardi (kirill ham); 63-shablon, 16-savol — matn o‘zgardi (kirill ham)",
   "payload": {
     "path": "content-update.json",
-    "sha256": "192160b87cbd337a1cb709176e535fa9895b4bdd5b9c7168ac2346cf69987980"
+    "sha256": "46abdd7dec285794fd224b071ba15fa07238d4079d189fea178c18c5bdc989fe"
   },
   "assets": [
-    {
-      "path": "updates/media/66-14.MOV",
-      "sha256": "96135f5e5d31bda341b7ce09b28b122bcd95fc354b45c199a3f397c2d0295c08",
-      "type": "video/mp4"
-    },
     {
       "path": "updates/media/63-20.jpg",
       "sha256": "c4a18178327456ad2805a0a3479e3be450cd8fceaa19e300919753b1b4f2284f",
