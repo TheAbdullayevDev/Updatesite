@@ -1,10 +1,10 @@
 {
-  "version": "1.0.38",
-  "generatedAt": "2026-12-03T11:04:16.580Z",
-  "notes": "Dasturchi rejimi: 57-shablon, 14-savol — variantlar o‘zgardi (kirill ham)",
+  "version": "1.0.39",
+  "generatedAt": "2026-12-04T12:37:41.383Z",
+  "notes": "Dasturchi rejimi: 60-shablon, 6-savol — variantlar o‘zgardi (kirill ham)",
   "payload": {
     "path": "content-update.json",
-    "sha256": "f90fdd2f836a6b5837dc5d22e3e45f2786c835eb8ac25b5a1d40e7fe640d0f59"
+    "sha256": "c9451664720c949e320a5895b72a0e1dafbc9039c14beb3a49d8e1aaae5f0b2c"
   },
   "assets": [
     {
