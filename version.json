@@ -1,10 +1,10 @@
 {
-  "version": "1.0.41",
-  "generatedAt": "2026-12-05T15:56:31.498Z",
-  "notes": "Dasturchi rejimi: 66-shablon, 2-savol — javob varianti o‘zgardi; 66-shablon, 2-savol — variantlar o‘zgardi; 66-shablon, 2-savol — to‘g‘ri javob o‘zgardi",
+  "version": "1.0.42",
+  "generatedAt": "2026-12-14T12:27:36.714Z",
+  "notes": "Dasturchi rejimi: 67-shablon, 2-savol — video o‘zgardi (kirill ham); 67-shablon, 2-savol — matn o‘zgardi (kirill ham); 67-shablon, 2-savol — variantlar o‘zgardi (kirill ham); 67-shablon, 2-savol — to‘g‘ri javob o‘zgardi (kirill ham); Yangi savol qo‘shildi: №1323 (67-shablon, 3-savol); 67-shablon, 3-savol — matn o‘zgardi (kirill ham); 67-shablon, 3-savol — variantlar o‘zgardi (kirill ham); 67-shablon, 3-savol — to‘g‘ri javob o‘zgardi (kirill ham); 67-shablon, 3-savol — rasm o‘zgardi (kirill ham); 67-shablon, 3-savol — video o‘zgardi (kirill ham); Kirill: 0 ta savol va 1323 ta maydon lotindan avtomatik to‘ldirildi",
   "payload": {
     "path": "content-update.json",
-    "sha256": "7070c6c89bec2e77d285bebd0b259cf7897707e831394bda6b3c1924acd758c3"
+    "sha256": "420fffb41713360dee76425191ef8c760ae19cf58c09a1aae48545ec27c67dd7"
   },
   "assets": [
     {
@@ -86,6 +86,16 @@
       "path": "updates/media/7875-271.mp4",
       "sha256": "1e67e3692d533dd55a979ab058a9a40a509f090e1c32fa528c3b5162e5afcd2f",
       "type": "application/octet-stream"
+    },
+    {
+      "path": "updates/media/67_2.MOV",
+      "sha256": "40d81c7896de03c384eb375415856b9122992f4c3db865a2d762c3a7bd9fe655",
+      "type": "video/quicktime"
+    },
+    {
+      "path": "updates/media/67_3.MOV",
+      "sha256": "bd05723a48e49f9871082b13272ff83c1763edb9c57e1d81df874a71f6cff714",
+      "type": "video/quicktime"
     }
   ]
 }
