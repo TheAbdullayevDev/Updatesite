@@ -1,10 +1,10 @@
 {
-  "version": "1.0.42",
-  "generatedAt": "2026-12-14T12:27:36.714Z",
-  "notes": "Dasturchi rejimi: 67-shablon, 2-savol — video o‘zgardi (kirill ham); 67-shablon, 2-savol — matn o‘zgardi (kirill ham); 67-shablon, 2-savol — variantlar o‘zgardi (kirill ham); 67-shablon, 2-savol — to‘g‘ri javob o‘zgardi (kirill ham); Yangi savol qo‘shildi: №1323 (67-shablon, 3-savol); 67-shablon, 3-savol — matn o‘zgardi (kirill ham); 67-shablon, 3-savol — variantlar o‘zgardi (kirill ham); 67-shablon, 3-savol — to‘g‘ri javob o‘zgardi (kirill ham); 67-shablon, 3-savol — rasm o‘zgardi (kirill ham); 67-shablon, 3-savol — video o‘zgardi (kirill ham); Kirill: 0 ta savol va 1323 ta maydon lotindan avtomatik to‘ldirildi",
+  "version": "1.0.43",
+  "generatedAt": "2026-12-14T12:44:49.729Z",
+  "notes": "Dasturchi rejimi: Yangi savol qo‘shildi: №1324 (67-shablon, 4-savol); 67-shablon, 4-savol — matn o‘zgardi (kirill ham); 67-shablon, 4-savol — variantlar o‘zgardi (kirill ham); 67-shablon, 4-savol — to‘g‘ri javob o‘zgardi (kirill ham); 67-shablon, 4-savol — rasm o‘zgardi (kirill ham); 67-shablon, 4-savol — video o‘zgardi (kirill ham); Yangi savol qo‘shildi: №1325 (67-shablon, 5-savol); 67-shablon, 5-savol — matn o‘zgardi (kirill ham); 67-shablon, 5-savol — variantlar o‘zgardi (kirill ham); 67-shablon, 5-savol — rasm o‘zgardi (kirill ham); 67-shablon, 5-savol — video o‘zgardi (kirill ham); 67-shablon, 5-savol — to‘g‘ri javob o‘zgardi (kirill ham); Yangi savol qo‘shildi: №1326 (67-shablon, 6-savol); 67-shablon, 6-savol — matn o‘zgardi (kirill ham); 67-shablon, 6-savol — variantlar o‘zgardi (kirill ham); 67-shablon, 6-savol — rasm o‘zgardi (kirill ham); 67-shablon, 6-savol — video o‘zgardi (kirill ham); Yangi savol qo‘shildi: №1327 (67-shablon, 7-savol); №1327 savol o‘chirildi (67-shablon, 7-savol); Kirill: 0 ta savol va 1326 ta maydon lotindan avtomatik to‘ldirildi",
   "payload": {
     "path": "content-update.json",
-    "sha256": "420fffb41713360dee76425191ef8c760ae19cf58c09a1aae48545ec27c67dd7"
+    "sha256": "da8c9e382eaf6f2b82839723e4c47053040118df69472bd1457fb764156220d1"
   },
   "assets": [
     {
@@ -95,6 +95,16 @@
     {
       "path": "updates/media/67_3.MOV",
       "sha256": "bd05723a48e49f9871082b13272ff83c1763edb9c57e1d81df874a71f6cff714",
+      "type": "video/quicktime"
+    },
+    {
+      "path": "updates/media/66_17.jpg",
+      "sha256": "6fbb32a05e1261d077c64680879919c970fadbf259b338816d5265915f49336e",
+      "type": "image/jpeg"
+    },
+    {
+      "path": "updates/media/67_4.MOV",
+      "sha256": "a8ce922aa72eff9fff8787138826e22f2b46d79cb6559603023f281a8656fa4c",
       "type": "video/quicktime"
     }
   ]
